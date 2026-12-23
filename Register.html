@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Register | Hornbill Martial Arts Academy Membership</title>
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to main content</a> 
+        
+        <header>
+            <div class="logo">
+                <img src="Images/HornbillLogo.webp" alt="" width="40" height="40">
+                <span>Hornbill Martial Arts Academy</span>
+            </div>
+            <nav aria-label="Main menu">
+                <ul class="navbar">
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="Programmes.html">Programmes</a></li>
+                    <li><a class="active" href="Register.html">Register</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id = "main">
+            <h1>JOIN OUR MEMBERSHIP</h1>
+            <p class = "lead">Field marked with * are required.</p>
+
+            <form id = "Register-form" action="#" method="post">
+            <!--1.Account: text, email, password,tel-->
+            <fieldset>
+                <legend>1.Your Account</legend>
+
+                <div class="Field">
+                    <label for="fullname">Full Name</label> <br>
+                    <input type="text" id="fullname" name="Full Name" placeholder="e.g. Cynthia Miranda Shimai" required>
+                </div>
+
+                <div class="Field">
+                    <label for="dateofbirth">Date Of Birth</label> <br>
+                    <input type="datetime" id="dateofbirth" name="Date Of Birth" placeholder="e.g" required> 
+                </div>
+
+                <div class="Field">
+                    <label for="email">Email</label> <br>
+                    <input type="email" id="email" name="Email" placeholder="e.g cynthiamiranda123@gmail.com" required>
+                </div>
+
+                <div class="Field">
+                    <label for="phoneNumber">Phone Number</label> <br>
+                    <input type="tel" id="phoneNumber" name="Phone Number" placeholder="011-XXXXXXXX" pattern="[0-9\-]{9,14}">
+                </div>
+
+                <div class="Field">
+                    <label for="password">Password</label> <br>
+                    <input type="password" id="password" name="Password" required>
+                </div>
+
+                <div class="Field">
+                    <span class="Gender">Gender*</span> <br>
+                    <label class="choice"><input type="radio" name="type" value="Woman" checked>Woman</label>
+                    <label class="choice"><input type="radio" name="type" value="Man">Man</label>
+                    <label class="choice"><input type="radio" name="type" value="Preferred not to say">Preferred Not To Say</label>
+                </div>
+            </fieldset>
+
+            <!--2.Membership & Specialist Course-->
+            <fieldset>
+                <legend>2.Membership & Specialist Course</legend>
+
+                <div class="Field">
+                    <label for="Membership">Choose Your Membership Type</label><br>
+                    <input type="text" id="Membership" name="Choose Your Membership Type" list="Membership" placeholder="Start typing">
+                    <datalist id="Membership">
+                        <option value="Basic"></option>
+                        <option value="Intermediate"></option>
+                        <option value="Advanced"></option>
+                        <option value="Elite"></option>
+                        <option value="Private Martial Arts Tuition"></option>
+                        <option value="Junior Membership"></option>
+                    </datalist>
+                </div>
+
+                <div class="Field">
+                    <label for="Membership">Choose Your Specialist Course And Fitness Training</label> <br>
+                    <input type="text" id="Membership" name="Choose Your Specialist Course And Fitness Training" list="Membership" placeholder="Start typing">
+                    <datalist id="Membership">
+                        <option value="Six-Week Begineer's Self Defence Course"></option>
+                        <option value="Use Of Fitness Room"></option>
+                        <option value="Personal Fitness Training"></option>
+                    </datalist>
+                </div>
+            </fieldset>
+
+            <!--3.Membership & Specialist Course-->
+            <fieldset>
+                <legend>3.Programmes</legend>
+
+                <div>
+                    <label for="Programmes">Choose Your Programmes (Hold Ctrl to choose many)</label> <br>
+                    <select id="Programmes" name="Programmes">
+                        <option>Jiu-Jitsu</option>
+                        <option>Karate</option>
+                        <option>Judo</option>
+                        <option>Muay Thai</option>
+                        <option>Private Tuition</option>
+                        <option>Open Mat</option>
+                        <option>Kids Jiu-Jitsu</option>
+                        <option>Kids Judo</option>
+                        <option>Kids Karate</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <!--4.Agreement and Submit-->
+            <fieldset>
+                <legend>4.Agreement And Submit</legend>
+
+                <div class="Field">
+                    <label class="choice"><input type="checkbox" name="agree" required>I agree to the terms</label>
+                </div>
+
+                <div class="buttons">
+                    <button type="submit">Register</button>
+                    <button type="reset">Clear</button>
+                </div>
+            </fieldset>
+            </form>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Hornbill Martial Arts Academy&trade; Miri,Sarawak</p>
+        </footer>
+    </body>
+</html>
